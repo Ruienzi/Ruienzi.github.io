@@ -18,13 +18,6 @@ title: "进展"
 :::
 :::
 
-**2027 国家社科课题申报**（活页 v5 已成，待作者事实补齐）
-
-::: {.progress-bar-wrap}
-::: {.progress-bar-fill style="width:80%"}
-:::
-:::
-
 **准定理化课程**（九讲讲义完成，待首轮试讲）
 
 ::: {.progress-bar-wrap}
