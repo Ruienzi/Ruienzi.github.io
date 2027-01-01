@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "袁润 · 文档即接口"
+  description: "袁润的个人网站：文档语义接口、源头语义化、知识组织语义化转型"
+  navbar:
+    left:
+      - text: "我是谁"
+        href: index.qmd
+      - text: "研究母题"
+        href: research.qmd
+      - text: "著作与论文"
+        href: works.qmd
+      - text: "课程与演讲"
+        href: teaching.qmd
+      - text: "进展"
+        href: progress.qmd
+      - text: "联系"
+        href: contact.qmd
+  page-footer:
+    center: "袁润 · 江苏大学科技信息研究所 · 用 Quarto 构建，一源多态"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    lang: zh

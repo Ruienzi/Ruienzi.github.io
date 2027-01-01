@@ -1,0 +1,38 @@
+---
+title: "进展"
+---
+
+## 长期事进度条
+
+**《数据科学与信息计量》全面修订**（内容层已收官，待出版关口）
+
+::: {.progress-bar-wrap}
+::: {.progress-bar-fill style="width:85%"}
+:::
+:::
+
+**《知识组织的语义化转型》专著**（大纲已定，扩写中）
+
+::: {.progress-bar-wrap}
+::: {.progress-bar-fill style="width:30%"}
+:::
+:::
+
+**2027 国家社科课题申报**（活页 v5 已成，待作者事实补齐）
+
+::: {.progress-bar-wrap}
+::: {.progress-bar-fill style="width:80%"}
+:::
+:::
+
+**准定理化课程**（九讲讲义完成，待首轮试讲）
+
+::: {.progress-bar-wrap}
+::: {.progress-bar-fill style="width:90%"}
+:::
+:::
+
+## 最新动态
+
+- 2027-01-01 个人网站上线（Quarto + GitHub Pages）
+- 2026-12-31 教材第 9–12 章挂账全清，11 图三层图题专项合并

@@ -1,0 +1,9 @@
+---
+title: "联系"
+---
+
+- 单位：江苏大学科技信息研究所
+- 邮箱：yrun@ujs.edu.cn
+- GitHub：[Ruienzi](https://github.com/Ruienzi)
+
+欢迎推荐新书、提问、交流文档语义接口与知识组织语义化转型。

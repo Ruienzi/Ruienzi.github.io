@@ -1,0 +1,11 @@
+:root{--ink:#163a5f;--accent:#e07b39;--kernel:#d9503f;--teal:#0f766e}
+body{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;color:#1f2937}
+h1,h2,h3{color:var(--ink)}
+h2{border-bottom:3px solid var(--accent);padding-bottom:.3em}
+.hero{background:linear-gradient(135deg,#163a5f,#1d6fb8 60%,#0f766e);color:#fff;border-radius:16px;padding:2.2em 2em;margin-bottom:1.5em}
+.hero h1{color:#fff;font-size:2.4em;margin:0}
+.hero .motto{font-size:1.15em;letter-spacing:.12em;margin-top:.6em}
+.progress-bar-wrap{background:#eef4fa;border-radius:999px;height:14px;overflow:hidden}
+.progress-bar-fill{background:linear-gradient(90deg,var(--accent),var(--kernel));height:100%}
+.card-grid{display:flex;flex-wrap:wrap;gap:14px}
+.card-grid .card{flex:1 1 42%;background:#f5f6f8;border:1px solid #e5e7eb;border-left:4px solid var(--ink);border-radius:10px;padding:1em}
